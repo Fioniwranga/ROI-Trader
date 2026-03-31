@@ -1,0 +1,199 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Algo-Trading Future - Strategic Investing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Ovo&family=EB+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+  <style>
+    :root {
+      --amber: #0f9c4d;
+      --california-gold: #ee3234;
+      --harvest-gold: #c12124;
+      --bg-primary: #050608;
+      --text-primary: #f0f0f0;
+      --accent: #55ff00; /* Futuristic Green */
+      --glass: rgba(255, 255, 255, 0.03);
+      --glass-border: rgba(255, 255, 255, 0.1);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Bookman Old Style', 'Ovo', serif; background: var(--bg-primary); color: var(--text-primary); overflow-x: hidden; }
+
+    /* FLOATING PARTICLES BG */
+    #canvas-bg {
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      z-index: -1;
+      opacity: 0.3;
+    }
+
+    .hero-container {
+      height: 60vh;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: url('algo_trading_hero_1774226774534.png') center/cover no-repeat;
+      overflow: hidden;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: linear-gradient(to bottom, rgba(5, 6, 8, 0.5), var(--bg-primary));
+    }
+
+    .hero-content {
+      z-index: 1;
+      text-align: center;
+      padding: 0 5%;
+    }
+
+    .hero-content h1 {
+      font-family: 'EB Garamond', 'Ovo', serif;
+      font-size: 52px;
+      margin-bottom: 20px;
+      border-right: 3px solid var(--amber);
+      white-space: nowrap;
+      overflow: hidden;
+      width: 0;
+      animation: typing 2.5s steps(40, end) forwards 0.5s, blink 0.75s step-end infinite;
+    }
+
+    @keyframes typing {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+
+    @keyframes blink {
+      from, to { border-color: transparent; }
+      50% { border-color: var(--amber); }
+    }
+
+    .content-wrapper {
+      max-width: 900px;
+      margin: -60px auto 100px;
+      padding: 60px;
+      background: rgba(10, 10, 10, 0.8);
+      backdrop-filter: blur(25px);
+      border: 1px solid var(--glass-border);
+      border-radius: 24px;
+      box-shadow: 0 40px 100px rgba(0,0,0,0.8);
+      position: relative;
+      opacity: 0;
+      transform: scale(0.95);
+      animation: scaleIn 1s cubic-bezier(0.22, 1, 0.36, 1) forwards 1s;
+    }
+
+    @keyframes scaleIn {
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .content-wrapper p { font-size: 18px; line-height: 1.8; margin-bottom: 25px; color: #bbbbbb; }
+    .content-wrapper h2 { font-family: 'EB Garamond', 'Ovo', serif; font-size: 32px; margin: 40px 0 20px; color: var(--amber); }
+
+    .back-nav {
+      position: fixed;
+      top: 30px;
+      left: 5%;
+      z-index: 1000;
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(0,0,0,0.5);
+      padding: 10px 20px;
+      border-radius: 50px;
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--glass-border);
+      transition: all 0.3s ease;
+    }
+
+    .back-nav:hover { background: var(--harvest-gold); transform: scale(1.05); }
+
+    footer { padding: 60px 5%; text-align: center; color: #444; }
+
+  </style>
+</head>
+<body>
+
+  <canvas id="canvas-bg"></canvas>
+
+  <a href="!DOCTYPE.html#blogs" class="back-nav">← Back to Insights</a>
+
+  <div class="hero-container">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div style="font-size: 14px; color: var(--california-gold); letter-spacing: 3px; font-weight: bold; margin-bottom: 15px;">TECH & FINANCE / 2026</div>
+      <h1>Future of Algorithmic Trading</h1>
+    </div>
+  </div>
+
+  <div class="content-wrapper">
+    <p>As we navigate through 2026, the intersection of finance and machine intelligence has reached a critical tipping point. Algorithmic trading is no longer about speed—it's about the sophisticated interpretation of non-linear data sets and global sentiment.</p>
+    
+    <h2>The Rise of Quantum-Ready Models</h2>
+    <p>At Strategic Investing, we have begun integrating quantum-enhanced optimization algorithms into our core execution engine. This allows us to process multi-variable risk assessments that were computationally impossible just two years ago.</p>
+    
+    <div style="background: rgba(15, 156, 77, 0.05); border: 1px dashed var(--california-gold); padding: 25px; margin: 40px 0; border-radius: 12px; font-family: monospace;">
+      <p style="color: var(--california-gold); font-size: 14px; margin-bottom: 10px;">[ALGO STATUS: ACTIVE]</p>
+      <p style="color: #aaa; margin: 0;">"The algorithm does not sleep. It does not feel fear. It only identifies opportunity where human emotion sees uncertainty."</p>
+    </div>
+
+    <p>Our strategy involves the use of "Smart Nodes"—distributed ledger-based execution points that provide our clients with near-zero latency slippage protection. This technological layer ensures that our capital remains agile even during rapid liquidity shifts.</p>
+    
+    <h2>Democratizing Institutional Tech</h2>
+    <p>Our goal is to bring these institutional-grade tools to our limited client base. By combining these advanced models with human oversight, we provide a "Centaur" approach to investing—where human intuition validates machine-driven opportunities.</p>
+  </div>
+
+  <footer>
+    <p>© 2026 Strategic Investing. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // FLOATING PARTICLES
+    const canvas = document.getElementById('canvas-bg');
+    const ctx = canvas.getContext('2d');
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+
+    const particles = [];
+    for(let i=0; i<60; i++) {
+      particles.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        size: Math.random() * 2 + 1,
+        speedX: Math.random() * 1 - 0.5,
+        speedY: Math.random() * 1 - 0.5
+      });
+    }
+
+    function animate() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.fillStyle = '#ee3234';
+      particles.forEach(p => {
+        p.x += p.x < 0 ? canvas.width : p.x > canvas.width ? -canvas.width : p.speedX;
+        p.y += p.y < 0 ? canvas.height : p.y > canvas.height ? -canvas.height : p.speedY;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+        ctx.fill();
+      });
+      requestAnimationFrame(animate);
+    }
+    animate();
+
+    // INITIALIZE LENIS
+    const lenis = new Lenis();
+    function raf(time) {
+      lenis.raf(time);
+      requestAnimationFrame(raf);
+    }
+    requestAnimationFrame(raf);
+  </script>
+</body>
+</html>

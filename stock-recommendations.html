@@ -1,0 +1,65 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stock Recommendations | Strategic Investing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Ovo&family=EB+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    :root{--amber:#0f9c4d;--california-gold:#ee3234;--harvest-gold:#c12124;--gold-gradient:linear-gradient(135deg,var(--amber),var(--california-gold),var(--harvest-gold))}
+    body{font-family: 'Bookman Old Style', 'Ovo', serif;background:#fff;color:#1a1a1a;overflow-x:hidden}
+    .back-btn{position:fixed;top:30px;left:30px;z-index:100;display:flex;align-items:center;gap:8px;padding:12px 24px;background:#fff;border:1px solid #e8e0d0;border-radius:50px;color:var(--california-gold);font-weight:600;font-size:14px;text-decoration:none;cursor:pointer;transition:all .4s;box-shadow:0 4px 20px rgba(0,0,0,.06)}
+    .back-btn:hover{background:var(--california-gold);color:#fff;transform:translateX(-4px)}
+    .page-hero{min-height:70vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:120px 5% 80px;background:linear-gradient(180deg,#fffcf2 0%,#fff 60%)}
+    .hero-title{font-family: 'EB Garamond', 'Ovo', serif;font-size:64px;font-weight:700;line-height:1.1;margin-bottom:25px}
+    .hero-title .gold{background:var(--gold-gradient);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+    .content-section{padding:100px 5%;max-width:1200px;margin:0 auto}
+    .service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:40px;margin-top:60px}
+    .s-card{padding:40px;background:#fff;border:1px solid #f0ebe0;border-radius:20px;transition:all .4s;display:flex;gap:20px}
+    .s-card:hover{box-shadow:0 20px 50px rgba(238, 50, 52,.15);transform:translateY(-5px);border-color:var(--california-gold)}
+    .s-icon{font-size:40px;background:var(--gold-gradient);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+    .reveal{opacity:0;transform:translateY(40px);transition:all .8s}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    @media(max-width:768px){.service-grid{grid-template-columns:1fr}.hero-title{font-size:40px}}
+  </style>
+</head>
+<body>
+  <a href="!DOCTYPE.html" class="back-btn">← Back to Home</a>
+  <section class="page-hero">
+    <div>
+      <div style="font-size:14px;font-weight:700;color:var(--california-gold);letter-spacing:2px;text-transform:uppercase;margin-bottom:20px" class="reveal">Market Alpha</div>
+      <h1 class="hero-title reveal">Stock <span class="gold">Recommendations</span></h1>
+      <p class="reveal" style="font-size:20px;color:#666;max-width:700px;margin:0 auto">Research-backed, high-conviction equity picks tailored for outstanding market outperformance.</p>
+    </div>
+  </section>
+  <div class="content-section reveal">
+    <div style="text-align:center;margin-bottom:60px">
+      <h2 style="font-family: 'EB Garamond', 'Ovo', serif;font-size:42px;margin-bottom:20px">Curated Alpha Picks</h2>
+      <p style="color:#555;font-size:18px;max-width:800px;margin:0 auto">Gain access to our exclusive shortlist of meticulously researched equities. We do the heavy lifting so you only invest in verified intrinsic value.</p>
+    </div>
+    <div class="service-grid">
+      <div class="s-card reveal">
+        <div class="s-icon">💎</div>
+        <div><h3>Blue-Chip Compounders</h3><p style="color:#666;margin-top:10px;line-height:1.7">Industry leaders with unassailable moats and consistent dividend growth for bedrock stability.</p></div>
+      </div>
+      <div class="s-card reveal">
+        <div class="s-icon">🚀</div>
+        <div><h3>High-Growth Midcaps</h3><p style="color:#666;margin-top:10px;line-height:1.7">Emerging market leaders selected for exponential earnings growth and massive TAM potential.</p></div>
+      </div>
+      <div class="s-card reveal">
+        <div class="s-icon">🔬</div>
+        <div><h3>Deep Value Plays</h3><p style="color:#666;margin-top:10px;line-height:1.7">Fundamentally sound companies trading significantly below their intrinsic valuations.</p></div>
+      </div>
+      <div class="s-card reveal">
+        <div class="s-icon">📊</div>
+        <div><h3>Special Situations</h3><p style="color:#666;margin-top:10px;line-height:1.7">Event-driven opportunities like spin-offs, mergers, and management changes that unlock rapid value.</p></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');obs.unobserve(x.target)}})},{threshold:.15});
+    document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+  </script>
+</body>
+</html>

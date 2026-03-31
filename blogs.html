@@ -1,0 +1,83 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Active Blogs & Market Insights | Strategic Investing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Ovo&family=EB+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --amber: #0f9c4d;
+      --california-gold: #ee3234;
+      --harvest-gold: #c12124;
+      --gold-gradient: linear-gradient(135deg, var(--amber), var(--california-gold), var(--harvest-gold));
+    }
+    body {
+      font-family: 'Bookman Old Style', 'Ovo', serif;
+      background: #ffffff;
+      color: #1a1a1a;
+      overflow-x: hidden;
+    }
+    .back-btn {
+      position: fixed;
+      top: 30px;
+      left: 30px;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      background: #ffffff;
+      border: 1px solid #e8e0d0;
+      border-radius: 50px;
+      color: var(--california-gold);
+      font-weight: 600;
+      font-size: 14px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.4s;
+    }
+    .back-btn:hover { background: var(--california-gold); color: #fff; transform: translateX(-4px); }
+    
+    .blogs-section { padding: 120px 5% 80px; text-align: center; background: linear-gradient(135deg, #fffdf5, #fff8e1); position: relative; }
+    .container { max-width: 1200px; margin: 0 auto; position: relative; z-index: 1; }
+    .blog-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; margin-top: 50px; }
+    .card { background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.05); text-align: left; transition: transform 0.3s; }
+    .card:hover { transform: translateY(-10px); }
+    .card-img { height: 250px; background: linear-gradient(135deg, #fffdf5, #ffe082); display: flex; align-items: center; justify-content: center; color: #999; font-weight: bold; }
+    .card-content { padding: 30px; }
+    .card-content h3 { margin-bottom: 15px; font-size: 24px; }
+    .card-content p { color: #666; font-size: 16px; margin-bottom: 20px; line-height: 1.6; }
+    .read-more { color: var(--california-gold); font-weight: 700; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <a href="!DOCTYPE.html" class="back-btn">← Back to Home</a>
+  <section class="blogs-section">
+    <div class="container">
+      <h2 style="font-family: 'EB Garamond', 'Ovo', serif; font-size: 52px; color: #1a1a1a;">ACTIVE BLOGS & MARKET INSIGHTS</h2>
+      <p style="color: var(--california-gold); font-size: 16px; text-transform: uppercase; letter-spacing: 2px; font-weight: 700; margin-top: 10px;">Deep Dives into Global Markets</p>
+
+      <div class="blog-row">
+        <div class="card">
+          <div class="card-img">Market Volatility</div>
+          <div class="card-content">
+            <h3>Market Volatility in 2026: A Deep Dive</h3>
+            <p>Exploring the primary drivers of recent market fluctuations and how our models are adaptively protecting capital.</p>
+            <a href="blog-volatility.html" class="read-more">Stay Updated →</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-img">Algorithmic Trading</div>
+          <div class="card-content">
+            <h3>The Future of Algorithmic Trading</h3>
+            <p>Predictive models and quantitative execution: how the next generation of trading empowers consistent growth.</p>
+            <a href="blog-algo.html" class="read-more">Stay Updated →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
